@@ -4,7 +4,7 @@
 
 A standalone, mathematically exact volumetric raymarcher for hydrogen atomic orbitals built on top of Three.js.
 
-👉 **[View the Live Interactive Demo](https://robbobbins.github.io/orbital-viewer-js/examples/index.html)**
+👉 **[View the Live Interactive Demo](https://va3oso.github.io/orbital-viewer-js/examples/index.html)**
 
 <br>
 
